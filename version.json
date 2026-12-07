@@ -1,9 +1,9 @@
 {
-  "web": 15,
+  "web": 16,
   "minNative": 4,
   "apkVersionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/ArkMode.apk",
-  "bundleUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/bundles/web-15.zip",
-  "notes": "New revision schedule + full test history",
-  "bundleSha256": "3c4f55c79d4a8d5e32f6edbc4e4e47b4ac204bf23397087ec03ae90724ff685a"
+  "bundleUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/bundles/web-16.zip",
+  "notes": "Wind-up focus dial",
+  "bundleSha256": "71f7170dbf587a73098dddd92f673bcce997ce70cdb70209e8d90e816ecf8041"
 }

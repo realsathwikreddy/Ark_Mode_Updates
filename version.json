@@ -1,9 +1,9 @@
 {
-  "web": 14,
+  "web": 15,
   "minNative": 4,
   "apkVersionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/ArkMode.apk",
-  "bundleUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/bundles/web-14.zip",
-  "notes": "Better thinking animation",
-  "bundleSha256": "3f4f21040bd2affe236890a27b417bd99b11101f752fd5f4f3be6a7b77dccc3b"
+  "bundleUrl": "https://raw.githubusercontent.com/realsathwikreddy/Ark_Mode_Updates/main/bundles/web-15.zip",
+  "notes": "New revision schedule + full test history",
+  "bundleSha256": "3c4f55c79d4a8d5e32f6edbc4e4e47b4ac204bf23397087ec03ae90724ff685a"
 }
